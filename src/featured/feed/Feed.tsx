@@ -1,7 +1,7 @@
-import { useEffect, useState } from "react";
+
 import { getFeed } from "./apis/feedApi";
 import FeedSidebar from "./FeedSideBar";
-import type {  Post } from "./types/feed.types";
+
 import FeedItem from "./Feeditem";
 
 import LoadingPosts from "./components/LoadingPosts";
@@ -10,7 +10,7 @@ import CreatePost from "./components/CreatePost";
 
 
 export default function Feed() {
- const {data,isError,isFetching,isLoading,error}=  useQuery({queryKey:['feed'],queryFn:getFeed,staleTime:5000,refetchOnMount:false,refetchOnWindowFocus:false});
+ const {data,isError,isLoading,error}=  useQuery({queryKey:['feed'],queryFn:getFeed,staleTime:5000,refetchOnMount:false,refetchOnWindowFocus:false});
 
   // const[postsList,setPosts]=useState<null|Post[]>(null)
   // const[isLoading,setLoading]=useState<boolean>(false)

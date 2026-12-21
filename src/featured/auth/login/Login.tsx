@@ -25,7 +25,7 @@ export default function Login() {
   if(!context)
     throw new Error('')
 
-  const {isLogin,setLogin,user,setUser}= context
+  const {isLogin,setLogin,setUser}= context
 
 
 
